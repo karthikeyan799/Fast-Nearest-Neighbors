@@ -1,0 +1,47 @@
+*{
+  padding: 0;
+  margin: 0;
+  /* box-sizing: border-box; */
+}
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+.leaflet-routing-container {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+ /* style={{
+        position: "absolute",
+        display: "flex",
+        // flexDirection:"column",
+        zIndex: 1000,
+        top: 50,
+        left: 10
+      }} */
+.direction{
+  width: 400px;
+  left: -400px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  background-color: darkcyan;
+  /* margin: 0; */
+  /* top: ; */
+  height: 100vh;
+  z-index: 1001;
+}
+.iconDistance{
+  display: flex;
+}
+.icons{
+  display: grid;
+}
+.distance{
+  /* background-color: rgb(230, 134, 134); */
+  border-radius: 5px;
+  padding: 10px;
+}
